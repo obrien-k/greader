@@ -1,3 +1,4 @@
+<img width="986" height="796" alt="B56E671D-1831-4468-AEE6-DAFA45807DFB_1_105_c" src="https://github.com/user-attachments/assets/46b54be1-210f-4b84-882b-62169c73e260" />
 # Google Takeout Search Activity Parser & Executive Dashboard
 
 A full-stack, enterprise-grade analytical platform that ingests decades of Google Takeout search activity archives (`.zip` exports containing `MyActivity.html` or `MyActivity.json`), stream-parses 100k+ historical records with $O(1)$ memory, categorizes queries into thematic clusters via a hybrid rule engine and Gemini GenAI fallback, stores pre-aggregated metrics in Google Cloud Firestore, and renders an interactive Executive Dashboard mirroring our 20-year Google Sheets analytical model (2007–2026).
